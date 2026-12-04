@@ -71,6 +71,15 @@ each action to a commit SHA. All are covered by [#51][51] (approved 2026-10-27).
 | pypa/gh-action-pypi-publish | v1.14.3 | BSD-3-Clause | Trusted publishing to PyPI |
 | github/codeql-action (CodeQL) | v4.39.3 | MIT (action), GitHub CodeQL terms (CLI) | Code scanning of Python and the workflows, on this public repository only |
 
+## Forks we publish
+
+Third-party projects that SpaceAI forks and publishes with its own changes, outside
+this repository. This repository does not depend on them.
+
+| Fork | Upstream | License | Our changes | Evaluation | Status |
+|---|---|---|---|---|---|
+| [Official-Space-AI/genesis-world](https://github.com/Official-Space-AI/genesis-world), `v1.0.0-spaceai` | [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) `v1.5.0` | Apache-2.0 | FEM materials with the constitutive laws of `constitutive.py` (Yeoh, Mooney-Rivlin, Ogden), stress and deformation getters for FEM and MPM, a per-vertex contact sensor and a grasp data recorder ([release notes](https://github.com/Official-Space-AI/genesis-world/blob/v1.0.0-spaceai/SPACEAI_RELEASE_NOTES.md)) | [#160][160] | Approved 2026-12-04 |
+
 [45]: https://github.com/Official-Space-AI/OpenPhysGraspGen/issues/45
 [46]: https://github.com/Official-Space-AI/OpenPhysGraspGen/issues/46
 [47]: https://github.com/Official-Space-AI/OpenPhysGraspGen/issues/47
@@ -82,3 +91,4 @@ each action to a commit SHA. All are covered by [#51][51] (approved 2026-10-27).
 [66]: https://github.com/Official-Space-AI/OpenPhysGraspGen/issues/66
 [72]: https://github.com/Official-Space-AI/OpenPhysGraspGen/issues/72
 [82]: https://github.com/Official-Space-AI/OpenPhysGraspGen/pull/82
+[160]: https://github.com/Official-Space-AI/OpenPhysGraspGen/issues/160
