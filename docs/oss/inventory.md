@@ -78,7 +78,7 @@ this repository. This repository does not depend on them.
 
 | Fork | Upstream | License | Our changes | Evaluation | Status |
 |---|---|---|---|---|---|
-| [Official-Space-AI/genesis-world](https://github.com/Official-Space-AI/genesis-world), `v1.0.0-spaceai` | [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) `v1.5.0` | Apache-2.0 | FEM materials with the constitutive laws of `constitutive.py` (Yeoh, Mooney-Rivlin, Ogden), stress and deformation getters for FEM and MPM, a per-vertex contact sensor and a grasp data recorder ([release notes](https://github.com/Official-Space-AI/genesis-world/blob/v1.0.0-spaceai/SPACEAI_RELEASE_NOTES.md)) | [#160][160] | Approved 2026-12-04 |
+| [Official-Space-AI/genesis-world](https://github.com/Official-Space-AI/genesis-world), `v1.0.0-spaceai` | [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) `v1.5.0` | Apache-2.0 | FEM materials with the constitutive laws of [`src/openphysgraspgen/constitutive.py`](../../src/openphysgraspgen/constitutive.py) (Yeoh, Mooney-Rivlin, Ogden), stress and deformation getters for FEM and MPM, a per-vertex contact sensor and a grasp data recorder ([release notes](https://github.com/Official-Space-AI/genesis-world/blob/v1.0.0-spaceai/SPACEAI_RELEASE_NOTES.md)) | [#160][160] | Approved 2026-12-04 |
 
 [45]: https://github.com/Official-Space-AI/OpenPhysGraspGen/issues/45
 [46]: https://github.com/Official-Space-AI/OpenPhysGraspGen/issues/46
