@@ -14,3 +14,12 @@ keywords:
   - simulation
   - hyperelasticity
   - dataset
+references:
+  - type: data
+    authors:
+      - name: SpaceAI
+    title: PhysGraspGen soft-object grasps
+    version: 1.0.0
+    doi: 10.5281/zenodo.23787394
+    license: CC-BY-NC-4.0
+    url: https://huggingface.co/datasets/Official-Space-AI/physgraspgen-dataset
