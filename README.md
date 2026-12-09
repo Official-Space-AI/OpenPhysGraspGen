@@ -17,7 +17,7 @@ squeezing, not only where it is grasping.
 
 It is the open part of SpaceAI's PhysGraspGen project. The library is pure Python
 and NumPy, with sensor layers that read contact buffers from
-[NVIDIA Newton](https://github.com/newton-physics/newton) (VBD solver).
+[Newton](https://github.com/newton-physics/newton) (VBD solver).
 
 > **Status: `1.0.0`, the first stable release.** See the [roadmap](#roadmap) for what
 > each release contains.
