@@ -16,7 +16,7 @@ OpenPhysGraspGen은 **변형체(deformable object)** 파지 데이터를 물리 
 수 있게 하는 것이 목적입니다.
 
 SpaceAI PhysGraspGen 프로젝트의 공개 부분이며, 순수 Python·NumPy로 작성되어
-있습니다. 센서 레이어는 [NVIDIA Newton](https://github.com/newton-physics/newton)
+있습니다. 센서 레이어는 [Newton](https://github.com/newton-physics/newton)
 (VBD solver)의 접촉 버퍼를 읽습니다.
 
 > **현재 상태: 첫 정식 릴리스(`1.0.0`).** 릴리스마다 들어간 내용은 [로드맵](#로드맵)을
