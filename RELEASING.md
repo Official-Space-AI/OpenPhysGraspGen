@@ -76,25 +76,27 @@ because that is the import name of the project's internal solver package (#28).
 
 ## Verifying a release
 
-Download the assets from the release page into one folder, then check the checksums and
-the build provenance:
+Download the assets from the release page into one folder and run the commands
+below from that folder. Set `version` to the release you downloaded. This
+example uses the stable release `1.0.0`.
+
+The image is published for `linux/amd64` under its version, with no `latest`
+tag. Verify the image's provenance and SBOM before pulling it by digest.
 
 ```sh
-sha256sum -c SHA256SUMS --ignore-missing
-gh attestation verify openphysgraspgen-1.0.0rc1-py3-none-any.whl --repo Official-Space-AI/OpenPhysGraspGen
-```
-
-The image is published for linux/amd64 only, under its version, with no `latest` tag. Look
-up the digest of the version, check that this repository's release workflow built it from
-the tag and attested its SBOM, and pull it by that digest:
-
-```sh
+version=1.0.0
+wheel="openphysgraspgen-${version}-py3-none-any.whl"
 image=ghcr.io/official-space-ai/openphysgraspgen
-digest=$(docker buildx imagetools inspect "$image:1.0.0rc1" --format '{{.Manifest.Digest}}')
+tag="v${version}"
+
+sha256sum -c SHA256SUMS --ignore-missing
+gh attestation verify "$wheel" --repo Official-Space-AI/OpenPhysGraspGen
+
+digest=$(docker buildx imagetools inspect "$image:$version" --format '{{.Manifest.Digest}}')
 for type in https://slsa.dev/provenance/v1 https://spdx.dev/Document/v2.3; do
   gh attestation verify "oci://$image@$digest" --repo Official-Space-AI/OpenPhysGraspGen \
     --signer-workflow Official-Space-AI/OpenPhysGraspGen/.github/workflows/release.yml \
-    --source-ref refs/tags/v1.0.0rc1 --predicate-type "$type"
+    --source-ref "refs/tags/$tag" --predicate-type "$type"
 done
 docker pull "$image@$digest"
 ```
