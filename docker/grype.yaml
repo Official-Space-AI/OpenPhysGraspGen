@@ -18,4 +18,159 @@
 #       name: python
 #       version: 3.12.13
 #     reason: "No 3.12 release fixes it; assessed in #NN"
-ignore: []
+ignore:
+  - vulnerability: CVE-2026-95691
+    package:
+      name: libssl3t64
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-95691
+    package:
+      name: openssl
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-95691
+    package:
+      name: openssl-provider-legacy
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-107496
+    package:
+      name: libssl3t64
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-107496
+    package:
+      name: openssl
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-107496
+    package:
+      name: openssl-provider-legacy
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-88823
+    package:
+      name: libssl3t64
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-88823
+    package:
+      name: openssl
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-88823
+    package:
+      name: openssl-provider-legacy
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-95692
+    package:
+      name: libssl3t64
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-95692
+    package:
+      name: openssl
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-95692
+    package:
+      name: openssl-provider-legacy
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 34), assessed in #142 and #175"
+  - vulnerability: CVE-2026-124709
+    package:
+      name: libssl3t64
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-124709
+    package:
+      name: openssl
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-124709
+    package:
+      name: openssl-provider-legacy
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-84786
+    package:
+      name: libssl3t64
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-84786
+    package:
+      name: openssl
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-84786
+    package:
+      name: openssl-provider-legacy
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-107493
+    package:
+      name: libssl3t64
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-107493
+    package:
+      name: openssl
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-107493
+    package:
+      name: openssl-provider-legacy
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-121482
+    package:
+      name: libssl3t64
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-121482
+    package:
+      name: openssl
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-121482
+    package:
+      name: openssl-provider-legacy
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-107494
+    package:
+      name: libssl3t64
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-107494
+    package:
+      name: openssl
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-107494
+    package:
+      name: openssl-provider-legacy
+      version: "3.5.9-1~deb13u1"
+    reason: "Fixed in Debian's 3.5.10-1~deb13u1, which no digest carries yet; not affected (finding 38), assessed in #155 and #175"
+  - vulnerability: CVE-2026-84243
+    package:
+      name: libc6
+      version: "2.41-12+deb13u5"
+    reason: "Fixed in Debian's 2.41-12+deb13u6, which no digest carries yet; not affected (finding 29), assessed in #107 and #175"
+  - vulnerability: CVE-2026-84243
+    package:
+      name: libc-bin
+      version: "2.41-12+deb13u5"
+    reason: "Fixed in Debian's 2.41-12+deb13u6, which no digest carries yet; not affected (finding 29), assessed in #107 and #175"
+  - vulnerability: CVE-2026-136270
+    package:
+      name: libc6
+      version: "2.41-12+deb13u5"
+    reason: "Fixed in Debian's 2.41-12+deb13u6, which no digest carries yet; mitigated by clearing the setuid and setgid bits (#176), assessed in #175"
+  - vulnerability: CVE-2026-136270
+    package:
+      name: libc-bin
+      version: "2.41-12+deb13u5"
+    reason: "Fixed in Debian's 2.41-12+deb13u6, which no digest carries yet; mitigated by clearing the setuid and setgid bits (#176), assessed in #175"
