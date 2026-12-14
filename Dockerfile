@@ -2,8 +2,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 # The release image: the published wheel, with its dataset extra, on the official Python
-# image. The base image is used unmodified and pinned by digest; its Debian packages keep
-# their own licenses. The image SBOM attached to each GitHub release lists every package.
+# image. The base image is pinned by digest and its packages are used unmodified, apart from
+# the setuid and setgid bits cleared below; its Debian packages keep their own licenses. The
+# image SBOM attached to each GitHub release lists every package.
 # Build it from a built wheel: python -m build --wheel, then
 # docker build --platform linux/amd64 .
 #
@@ -19,13 +20,18 @@ ARG BASE_DOCKERFILE=https://github.com/docker-library/python/blob/3d7e95597e56a4
 
 # NumPy, PyArrow and PyYAML come at the exact versions in docker/requirements.txt, as
 # wheels, so the image holds what was reviewed and a rebuild of a tag holds the same.
+# The image runs as user 1000 and never changes user or group, so the base's setuid and
+# setgid programs (su, passwd, mount and others) only give a process in the container a way
+# to root, as CVE-2026-136270 does (#175). Only the bits are cleared; the files stay as
+# Debian ships them.
 COPY dist/*.whl docker/requirements.txt /tmp/dist/
 RUN wheel="$(ls /tmp/dist/*.whl)" \
     && python -m pip install --no-cache-dir --root-user-action=ignore --only-binary=:all: \
         --constraint /tmp/dist/requirements.txt "${wheel}[dataset]" \
     && rm -rf /tmp/dist \
     && groupadd --gid 1000 openpgg \
-    && useradd --create-home --uid 1000 --gid 1000 openpgg
+    && useradd --create-home --uid 1000 --gid 1000 openpgg \
+    && find / -xdev -type f -perm /6000 -exec chmod a-s {} +
 
 COPY LICENSE NOTICE /usr/share/doc/openphysgraspgen/
 RUN printf '%s\n' \
