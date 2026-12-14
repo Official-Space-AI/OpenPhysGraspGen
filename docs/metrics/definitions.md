@@ -48,19 +48,22 @@ and maintainer hours.
 
 ## Baseline and targets
 
-| Metric | Baseline (2026-09) | October 2026 | Target (2026-12) |
-|---|---|---|---|
-| Median first response to outside items | none opened | 7.8 h (2 items) | ≤ 48 h |
-| Median pull request lead time | none merged | 22.5 h (41 pull requests) | ≤ 48 h |
-| Outside items without a response after 7 days | 0 | 0 | 0 |
-| Outside pull request authors | 0 | 2 | set at the November review |
-| Open `good first issue` | 0 | 5 | ≥ 5 |
-| Releases with SBOM | none released | 1 of 1 (`1.0.0rc1`) | every release |
+| Metric | Baseline (2026-09) | October 2026 | November 2026 | Target (2026-12) |
+|---|---|---|---|---|
+| Median first response to outside items | none opened | 7.8 h (2 items) | 14.9 h (14 items) | ≤ 48 h |
+| Median pull request lead time | none merged | 22.5 h (41 pull requests) | 22.8 h (27 pull requests) | ≤ 48 h |
+| Outside items without a response after 7 days | 0 | 0 | 0 | 0 |
+| Outside pull request authors | 0 | 2 | 2 | ≥ 2 |
+| Open `good first issue` | 0 | 5 | 1 | ≥ 5 |
+| Releases with SBOM | none released | 1 of 1 (`1.0.0rc1`) | 1 of 1 (`1.0.0`) | every release |
 
 September had no public activity: the repository was published on 2026-08-25 with
 three pull requests by one maintainer, and work resumed in the open on 2026-10-22.
 The rows in `kpi.csv` for August and September were collected on 2026-10-30, when the
 lead time column was added. The October row is the full month, from the 1 November run.
+The November row comes from the [1 December run](https://github.com/Official-Space-AI/OpenPhysGraspGen/actions/runs/46653260823).
+November was the first month to count Q&A discussions. The earlier rows leave both Q&A columns empty.
+The December target of two outside pull request authors matches the count in each of the two preceding months.
 
 ## Review
 
