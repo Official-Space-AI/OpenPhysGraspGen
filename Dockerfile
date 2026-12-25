@@ -10,8 +10,8 @@
 # The base image is written out in FROM so that Dependabot can propose a new digest.
 # BASE_IMAGE repeats it for the label and NOTICE.container, and
 # .github/scripts/check_image.sh fails when the two differ.
-FROM docker.io/library/python:3.12-slim-trixie@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
-ARG BASE_IMAGE=docker.io/library/python:3.12-slim-trixie@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+FROM docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+ARG BASE_IMAGE=docker.io/library/python:3.12-slim-trixie@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 # The docker-library/python Dockerfile that built the base image, at the commit that the
 # org.opencontainers.image.source annotation of its linux/amd64 manifest names, for
 # NOTICE.container. check_image.sh fails when it does not match that annotation.
