@@ -1,8 +1,8 @@
 # Reviewers requested for each area, from the maintainers table in GOVERNANCE.md.
-# Branch protection still asks for one approving review from any maintainer other
-# than the author; code owners are requested, not required. The last matching
-# pattern wins, so the general rule comes first. A code owner needs write access to
-# the repository, so a maintainer is added here once they have it.
+# Code owners are requested, not required; CONTRIBUTING.md describes the review that
+# a pull request needs. The last matching pattern wins, so the general rule comes
+# first. A code owner needs write access to the repository, so a maintainer is added
+# here once they have it.
 
 # Every file: the project lead and the maintainer for repository operations.
 *                                       @oollccddss @kms8720

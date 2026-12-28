@@ -59,8 +59,20 @@ release notes.
 
 - Every pull request needs the required checks to pass (lint, tests on Python
   3.10–3.14, dependency review, the wheel build, CodeQL for Python and for the
-  workflows) and one approving review from a maintainer other than the author (see
-  [GOVERNANCE.md](GOVERNANCE.md)). Branch protection on `main` enforces both.
+  workflows) and an independent review, which its author cannot give. Branch protection
+  on `main` enforces the checks.
+- A review ends in one of three outcomes, so that you always know the next step:
+
+  | Outcome | What it means | Next step |
+  |---|---|---|
+  | **Approved** | The change is ready | It is merged |
+  | **Changes requested** | The approach is right, and the review lists what to fix | Once the fixes are checked, it is merged |
+  | **Alternative proposed** | The review recommends another approach and explains why | The reworked change is reviewed again, then merged |
+
+- A review is made by a maintainer or by the automated reviewer that the maintainers
+  run. An automated review says that it is one, and may be posted from a maintainer's
+  account. Either way the maintainers answer for what is merged. If you would like a
+  maintainer to look at your pull request or at a review comment, say so there.
 - Reviews are requested automatically from the maintainers who look after the files
   a pull request changes, as listed in [`.github/CODEOWNERS`](.github/CODEOWNERS).
 - Maintainers aim to give a first response within **48 hours**.

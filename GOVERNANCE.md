@@ -30,8 +30,9 @@ reports and security issues.
 ## Decision making
 
 - **Everyday changes** (bug fixes, docs, tests, small features) are decided in the
-  pull request: the required checks pass and one maintainer other than the author
-  approves. The `main` branch enforces both, for administrators too.
+  pull request: the required checks pass and an independent review approves the change,
+  as [CONTRIBUTING.md](CONTRIBUTING.md#review) describes. The `main` branch enforces the
+  checks, for administrators too, and the maintainers answer for what is merged.
 - **Larger changes** (new modules, public API changes, new runtime dependencies,
   dropping a supported Python version) start as an issue labelled `proposal`.
   The proposal stays open for at least 5 business days. If no maintainer objects,
