@@ -81,11 +81,12 @@ openphysgraspgen benchmark pg-t1 path/to/dataset --json pg-t1.json
 consistency, diversity)을 검사합니다. `metadata.yaml`이 있는 데이터셋 루트에서 실행합니다.
 
 ```bash
-python -I tools/check_dataset.py . --seed <the tester's seed>
+python -I tools/check_dataset.py . --seed 20261116
 ```
 
-Python 3.10 이상과 NumPy, PyArrow, PyYAML만 있으면 되고, 이 패키지는 필요 없습니다.
-옵션, 합격 기준, 보고서 내용은 [The check](docs/dataset/format.md#the-check)에 있습니다.
+실제 검사에서는 `20261116` 대신 검사자의 정수 시드를 넣으세요. Python 3.10 이상과
+NumPy, PyArrow, PyYAML만 있으면 되고, 이 패키지는 필요 없습니다. 옵션, 합격 기준,
+보고서 내용은 [The check](docs/dataset/format.md#the-check)에 있습니다.
 
 구성방정식을 직접 계산하는 예시와 Newton 접촉 라벨 기록 예시는
 [영문 README](README.md#quick-start)에 있습니다.

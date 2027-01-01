@@ -346,11 +346,11 @@ or newer: nothing from this package, and no video decoder.
 From the dataset's root, the folder that holds `metadata.yaml`:
 
 ```
-python -I tools/check_dataset.py . --seed <the tester's seed>
+python -I tools/check_dataset.py . --seed 20261116
 python -I tools/check_dataset.py . --seed 20261116 --json report.json --workers 8
 ```
 
-`-I` keeps the interpreter from importing from the working directory or `PYTHONPATH`, and the
+Replace `20261116` with your own integer seed for an actual check. `-I` keeps the interpreter from importing from the working directory or `PYTHONPATH`, and the
 script drops its own folder from the path, so no file beside it in `tools/` can stand in for a
 module it imports. `-I` also leaves out packages installed with `pip install --user`: install
 NumPy, PyArrow and PyYAML in a virtual environment or in the interpreter's own site-packages, or
