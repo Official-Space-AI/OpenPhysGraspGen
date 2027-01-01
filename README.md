@@ -62,12 +62,17 @@ For development:
 ```bash
 git clone https://github.com/Official-Space-AI/OpenPhysGraspGen.git
 cd OpenPhysGraspGen
-pip install -e ".[dev]"
+pip install -e ".[dev,dataset]"
 ruff check . && ruff format --check .
 pytest
 ```
 
-The same checks run in CI on every pull request, with tests on Python 3.10 to 3.14.
+The minimal end-user install (`pip install openphysgraspgen`) does not include
+the test or dataset dependencies. Running the full test suite matches the CI test
+matrix (`.github/workflows/ci.yml`) by installing both `dev` and `dataset` extras;
+linting alone needs only `.[dev]`. The same checks run in CI on every pull
+request, with tests on Python 3.10 to 3.14. See
+[CONTRIBUTING.md](CONTRIBUTING.md#workflow) for the full contributor setup.
 
 ## Quick start
 
