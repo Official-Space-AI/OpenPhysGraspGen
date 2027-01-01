@@ -29,5 +29,5 @@ work, together with the commercial offerings listed in
 [docs/governance/open-core.md](docs/governance/open-core.md). It is not offered yet.
 When it is, this page will say what it includes and how to start.
 
-Until then, write to **oss.spaceai@gmail.com** if your organization needs support
+Until then, write to **official@spaceai.co.kr** if your organization needs support
 beyond what the community channels give, or a commercial license for the dataset.

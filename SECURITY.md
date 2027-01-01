@@ -14,7 +14,7 @@ problem.
 
 Report it privately through
 [GitHub private vulnerability reporting](https://github.com/Official-Space-AI/OpenPhysGraspGen/security/advisories/new)
-or by email to **oss.spaceai@gmail.com**.
+or by email to **official@spaceai.co.kr**.
 
 Include:
 

@@ -207,7 +207,7 @@ request that changes NumPy or PyArrow in `docker/requirements.txt`:
 Every image carries a written offer in `NOTICE.container`: for at least three years after
 we last distribute an image, SpaceAI gives anyone who asks a complete machine-readable copy
 of the corresponding source of its components under the GPL, the LGPL, the MPL-2.0 or
-another license that requires source availability. Requests come to oss.spaceai@gmail.com.
+another license that requires source availability. Requests come to official@spaceai.co.kr.
 The maintainers answer within 30 days and charge nothing beyond the cost of physically
 performing the distribution; a download link costs nothing. From 1.0.0rc1 on, each release
 also attaches the image's source as `openphysgraspgen-image-<version>-sources.tar`, so a

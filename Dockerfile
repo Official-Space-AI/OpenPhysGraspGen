@@ -68,7 +68,7 @@ RUN printf '%s\n' \
     "of the corresponding source of any component of this image under the GPL, the LGPL," \
     "the MPL-2.0 or another license that requires source availability, the CPython build" \
     "and the GCC runtime libraries above included, for no more than the cost of physically" \
-    "performing the distribution. Write to oss.spaceai@gmail.com with the image tag or" \
+    "performing the distribution. Write to official@spaceai.co.kr with the image tag or" \
     "digest and the components you need." \
     > /usr/share/doc/openphysgraspgen/NOTICE.container
 
