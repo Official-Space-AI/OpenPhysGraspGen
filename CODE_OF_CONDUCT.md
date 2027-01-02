@@ -60,7 +60,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement at
-**oss.spaceai@gmail.com**. Reports are seen only by the maintainers listed in
+**official@spaceai.co.kr**. Reports are handled by the maintainers listed in
 [GOVERNANCE.md](GOVERNANCE.md); a maintainer involved in a report is excluded
 from handling it.
 All complaints will be reviewed and investigated promptly and fairly.

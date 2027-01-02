@@ -24,7 +24,7 @@ how, and how that will change as the community grows.
 
 The project lead is **신동현 (@oollccddss)**.
 
-Maintainers can be reached privately at **oss.spaceai@gmail.com** for conduct
+Maintainers can be reached privately at **official@spaceai.co.kr** for conduct
 reports and security issues.
 
 ## Decision making
