@@ -1250,9 +1250,13 @@ def test_a_git_lfs_pointer_is_named(root):
 def test_without_checksums_a_damaged_file_is_read_as_it_is(root):
     path = root / APPLE
     data = bytearray(path.read_bytes())
-    # The first page of the first column: its checksum no longer holds.
-    group = pq.read_metadata(path).row_group(0).column(0)
-    data[group.data_page_offset + group.total_compressed_size // 2] ^= 0x01
+    # A column chunk ends with the data of its last page. Its middle can lie in a page
+    # header, which cannot be read at all, so that no checksum is compared.
+    column = pq.read_metadata(path).row_group(0).column(0)
+    start = column.data_page_offset
+    if column.has_dictionary_page:
+        start = column.dictionary_page_offset
+    data[start + column.total_compressed_size - 1] ^= 0x01
     path.write_bytes(bytes(data))
     report = check(root, checksums=False)
     (error,) = [e for e in errors(report, APPLE) if "cannot be read" in e]
