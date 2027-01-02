@@ -10,8 +10,8 @@
 # unless the Dockerfile's FROM line and BASE_IMAGE name the same base image, the image's
 # label names it too, BASE_DOCKERFILE is the Dockerfile that built that base image, the
 # notice is in the image, the CLI and the dataset extra work, the image runs as a numeric
-# user other than root, and no FFmpeg file is in the image: the FFmpeg evaluation covers
-# running a user's own FFmpeg, not shipping one.
+# user other than root, no file is setuid or setgid, and no FFmpeg file is in the image:
+# the FFmpeg evaluation covers running a user's own FFmpeg, not shipping one.
 set -eu
 
 image=$1
@@ -53,6 +53,12 @@ case "$user" in
   "" | 0 | 0:* | *[!0-9:]*) fail "the image's user is '$user', not a numeric user other than root" ;;
 esac
 [ "$(docker run --rm --entrypoint id "$image" -u)" != 0 ] || fail "the image runs as root"
+
+# A setuid or setgid program would let a process in the container become root or another
+# user, which a running user of 1000 never needs (#175). The Dockerfile clears the bits, and
+# this check keeps a new base digest from bringing one back.
+found=$(docker run --rm --user root --entrypoint find "$image" / -xdev -type f -perm /6000 -print)
+[ -z "$found" ] || fail "the image holds setuid or setgid files: $found"
 
 found=$(docker run --rm --user root --entrypoint find "$image" / -xdev \
   \( -iname '*ffmpeg*' -o -name 'libav*' \) -print)
