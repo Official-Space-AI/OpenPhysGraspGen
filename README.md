@@ -98,11 +98,12 @@ consistency, diversity) with the script it ships, from the dataset's root, the f
 that holds `metadata.yaml`:
 
 ```bash
-python -I tools/check_dataset.py . --seed <the tester's seed>
+python -I tools/check_dataset.py . --seed 20261116
 ```
 
-It needs only Python 3.10 or newer with NumPy, PyArrow and PyYAML, and nothing from
-this package. The options, the acceptance values and the report are under
+Replace `20261116` with your own integer seed for an actual check. It needs only
+Python 3.10 or newer with NumPy, PyArrow and PyYAML, and nothing from this package.
+The options, the acceptance values and the report are under
 [The check](docs/dataset/format.md#the-check).
 
 Evaluate a constitutive law directly:
